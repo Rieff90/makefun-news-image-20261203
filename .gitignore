@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+out/
+out1/
+out2/
+thumb_300.png
+entry_rgb.png
+render-report.json
